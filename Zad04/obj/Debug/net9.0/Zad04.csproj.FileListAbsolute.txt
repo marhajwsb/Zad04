@@ -1,0 +1,15 @@
+/Users/majahajda/repos/Zad04/Zad04/obj/Debug/net9.0/Zad04.GeneratedMSBuildEditorConfig.editorconfig
+/Users/majahajda/repos/Zad04/Zad04/obj/Debug/net9.0/Zad04.AssemblyInfoInputs.cache
+/Users/majahajda/repos/Zad04/Zad04/obj/Debug/net9.0/Zad04.AssemblyInfo.cs
+/Users/majahajda/repos/Zad04/Zad04/obj/Debug/net9.0/Zad04.csproj.CoreCompileInputs.cache
+/Users/majahajda/repos/Zad04/Zad04/obj/Debug/net9.0/Zad04.sourcelink.json
+/Users/majahajda/repos/Zad04/Zad04/bin/Debug/net9.0/Zad04
+/Users/majahajda/repos/Zad04/Zad04/bin/Debug/net9.0/Zad04.deps.json
+/Users/majahajda/repos/Zad04/Zad04/bin/Debug/net9.0/Zad04.runtimeconfig.json
+/Users/majahajda/repos/Zad04/Zad04/bin/Debug/net9.0/Zad04.dll
+/Users/majahajda/repos/Zad04/Zad04/bin/Debug/net9.0/Zad04.pdb
+/Users/majahajda/repos/Zad04/Zad04/obj/Debug/net9.0/Zad04.dll
+/Users/majahajda/repos/Zad04/Zad04/obj/Debug/net9.0/refint/Zad04.dll
+/Users/majahajda/repos/Zad04/Zad04/obj/Debug/net9.0/Zad04.pdb
+/Users/majahajda/repos/Zad04/Zad04/obj/Debug/net9.0/Zad04.genruntimeconfig.cache
+/Users/majahajda/repos/Zad04/Zad04/obj/Debug/net9.0/ref/Zad04.dll
